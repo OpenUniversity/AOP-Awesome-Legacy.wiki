@@ -8,8 +8,8 @@ An aspect mechanism is the **back-end** of your DSAL that handles the weaving pr
 Awesome facilitates the back-end implementation (either for a single DSAL or for multiple ones). To implement the front-end, you may utilize existing tools such as  Xtext.
 
 **Outline**
-* [Developing a New Aspect Mechanism](#Developing-a-New-Aspect-Mechanism)
-* [Developing a New Multi-Mechanism](#Developing-a-New-Multi-Mechanism)
+* [Developing a New Aspect Mechanism](#developing-a-new-aspect-mechanism)
+* [Developing a New Multi-Mechanism](#developing-a-new-multi-mechanism)
 
 ## Developing a New Aspect Mechanism
 
