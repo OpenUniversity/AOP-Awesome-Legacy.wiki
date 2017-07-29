@@ -47,7 +47,7 @@ public boolean handledByMe(LazyClassGen aspectClazz) {
 }
 ```
 
-The implementation of the above-mentioned methods is out of the scope of this guide. These details are provided in another guide - HelloAwesome - where we implement a fully functioning DSAL. Each mechanism has a manifest file describing its key properties. The manifest for our Validate mechanism is _validate.manifest_ (marked in the figure). In future releases of the framework this manifest will play a significant role and will greatly simplify the coding effort required.
+The implementation of the above-mentioned methods is out of the scope of this guide. These details are provided in another guide - [Hello Awesome](https://github.com/OpenUniversity/AOP-Awesome-Legacy/wiki/Hello-Awesome) - where we implement a fully functioning DSAL. Each mechanism has a manifest file describing its key properties. The manifest for our Validate mechanism is _validate.manifest_ (marked in the figure). In future releases of the framework this manifest will play a significant role and will greatly simplify the coding effort required.
 
 To conclude, to develop an aspect mechanism:
 1. An aspect mechanism project should be created using a wizard.
