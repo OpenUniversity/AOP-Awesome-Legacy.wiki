@@ -12,4 +12,4 @@ After a few modifications to the base code, you may be interested in producing a
 Notes:
 
 * The file build.properties was updated to include also the _resources_ folder in the build.
-* ____After installing a new version it is recommended to start Eclipse with the _-clean_ flag.
+* After installing a new version it is recommended to start Eclipse with the _-clean_ flag.
