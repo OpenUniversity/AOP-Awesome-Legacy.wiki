@@ -7,7 +7,7 @@ A _domain-specific aspect language_ (DSAL) is an aspect language that is focused
 2. Create a multi-DSAL weaver – this multi mechanism weaver can handle the weaving of multiple DSALs, while taking care of the different aspect interactions that arise.
 
 Awesome is implemented on top of the Eclipse IDE, and is currently targeted for the Java platform.
-* [InstallationInstructions](http://trac.cslab.openu.ac.il/svn-awesome/wiki/InstallationInstructions) – download and install Awesome.
+* [Installation Instructions](https://github.com/OpenUniversity/AOP-Awesome-Legacy/wiki/Installation-Instructions) – download and install Awesome.
 * [GettingStarted](http://trac.cslab.openu.ac.il/svn-awesome/wiki/GettingStarted) – learn how to start developing your aspect/multi mechanisms.
 * [DeveloperGuide](http://trac.cslab.openu.ac.il/svn-awesome/wiki/DeveloperGuide) - notes about the Awesome development process (for awesome developers).
 * [AwesomeArchitecture](http://trac.cslab.openu.ac.il/svn-awesome/wiki/AwesomeArchitecture) - discussing the Awesome architecture (for awesome developers).
