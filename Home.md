@@ -10,7 +10,7 @@ Awesome is implemented on top of the Eclipse IDE, and is currently targeted for 
 * [Installation Instructions](https://github.com/OpenUniversity/AOP-Awesome-Legacy/wiki/Installation-Instructions) – download and install Awesome.
 * [Getting Started](https://github.com/OpenUniversity/AOP-Awesome-Legacy/wiki/Getting-Started) – learn how to start developing your aspect/multi mechanisms.
 * [Developer Guide](https://github.com/OpenUniversity/AOP-Awesome-Legacy/wiki/Developer-Guide) - notes about the Awesome development process (for awesome developers).
-* [Awesome Architecture](http://trac.cslab.openu.ac.il/svn-awesome/wiki/AwesomeArchitecture) - discussing the Awesome architecture (for awesome developers).
+* [Awesome Architecture](https://github.com/OpenUniversity/AOP-Awesome-Legacy/wiki/Awesome-Architecture) - discussing the Awesome architecture (for awesome developers).
 * [User Stories](http://trac.cslab.openu.ac.il/svn-awesome/wiki/UserStories) - list of the planned features of the framework.
 
 **Awesome Links**
